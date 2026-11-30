@@ -1,0 +1,16 @@
+{
+  "name": "enterprise-ai-quality-lab",
+  "version": "1.0.0",
+  "description": "Enterprise AI Quality Engineering automation framework",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^26.6.3"
+  },
+  "scripts": {"api": "node api/server.js",
+              "test": "playwright test"},
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

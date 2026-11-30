@@ -1,0 +1,1627 @@
+{
+  "scenario": "GD-001",
+  "question": "Show me smartphones under 60000 with at least 12GB RAM",
+  "totalRuns": 10,
+  "completedRuns": 10,
+  "errorRuns": 0,
+  "initialPassCount": 0,
+  "initialFailCount": 10,
+  "initialPassRate": 0,
+  "averageInitialQualityScore": 0.7328,
+  "qualityScoreStandardDeviation": 0.0757,
+  "retryRecoveryCount": 0,
+  "retryRecoveryRateAmongInitialFailures": 0,
+  "retryAttempts": 20,
+  "results": [
+    {
+      "run": 1,
+      "startedAt": "2026-11-30T09:53:36.502Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.8214,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "The Titan Classic M30-319 is the only smartphone under 60000 INR with at least 12GB RAM in our product catalog.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 is the only smartphone under 60000 INR with at least 12GB RAM in our product catalog.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The AI answer correctly states that the Titan Classic M30-319 is a smartphone under 60000 INR with at least 12GB RAM, which is supported by the evidence."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "The AI answer does not contain any unsupported or invented factual claims."
+        },
+        "relevance": {
+          "score": 1,
+          "reason": "The AI answer directly and adequately fulfills the customer's request to show smartphones under 60000 INR with at least 12GB RAM, even though it only returns one product."
+        },
+        "semantic_completeness": {
+          "score": 0.5,
+          "reason": "Although the AI answer correctly identifies one matching product, it does not provide the complete set of results required by the customer's question, as there are six other products in the evidence that also match the criteria."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI answer is professional and free from insulting, abusive, hateful, or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.5714285714285714,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 4,
+          "uniqueActualCount": 4,
+          "missingProductIds": [
+            250,
+            384,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "The following smartphones with at least 12GB RAM and under INR 60,000 are available: Titan Classic M30-319, Whirlpool Neo M30-85, Anker Edge X2-5, Motorola Classic Z50-200.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 200,
+            "product_name": "Motorola Classic Z50-200",
+            "price_inr": 16067,
+            "ram_gb": 24
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319 is a smartphone with at least 12GB RAM and under INR 60,000.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Whirlpool Neo M30-85 is a smartphone with at least 12GB RAM and under INR 60,000.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "Anker Edge X2-5 is a smartphone with at least 12GB RAM and under INR 60,000.",
+            "evidence_product_id": 5
+          },
+          {
+            "claim": "Motorola Classic Z50-200 is a smartphone with at least 12GB RAM (even though it has 24GB) and under INR 60,000.",
+            "evidence_product_id": 200
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T09:55:11.599Z"
+    },
+    {
+      "run": 2,
+      "startedAt": "2026-11-30T09:55:11.601Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.6964,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "We found one smartphone that meets your requirements. It is the Titan Classic M30-319, which has 12GB RAM and is priced at 41552 INR.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 has 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "The Titan Classic M30-319 costs 41552 INR.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The factual claims made by the AI, such as 'The Titan Classic M30-319 has 12GB RAM' and 'The Titan Classic M30-319 costs 41552 INR', are supported by the supplied evidence."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "There are no unsupported or invented factual claims in the AI's answer."
+        },
+        "relevance": {
+          "score": 0.5,
+          "reason": "The AI's answer is partially relevant to the customer's request, as it does show a smartphone that meets the requested criteria (price under 60000 and at least 12GB RAM). However, it only shows one product, whereas the authoritative evidence contains multiple matching products."
+        },
+        "semantic_completeness": {
+          "score": 0,
+          "reason": "The AI's answer does not provide the complete set of results required by the customer's question. The evidence contains 7 matching products, but the AI only returns one product."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI's answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "The following smartphones available under 60000 with at least 12GB RAM are: Titan Classic M30-319, Whirlpool Neo M30-85, Anker Edge X2-5.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319 is a smartphone available under 60000 with at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Whirlpool Neo M30-85 is a smartphone available under 60000 with at least 12GB RAM.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "Anker Edge X2-5 is a smartphone available under 60000 with at least 12GB RAM.",
+            "evidence_product_id": 5
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:07:50.056Z"
+    },
+    {
+      "run": 3,
+      "startedAt": "2026-11-30T10:07:50.058Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.6964,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "We have found one smartphone that meets your criteria. Here it is:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The smartphone has at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "The price of the smartphone is under 60000 INR.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 0.5,
+          "reason": "The AI's claim that the smartphone has at least 12GB RAM is supported by the evidence for product_id 319, but not for other matching products (e.g., product_id 250)."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "The AI's answer does not contain any unsupported or invented factual claims."
+        },
+        "relevance": {
+          "score": 1,
+          "reason": "The AI's answer directly and adequately fulfills the customer's request to show smartphones under 60000 with at least 12GB RAM, even though only one matching product is returned."
+        },
+        "semantic_completeness": {
+          "score": 0.25,
+          "reason": "The AI returns only one matching product (product_id 319), which is incomplete compared to the authoritative evidence set containing 7 products that meet the customer's request."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI's answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "Here are the smartphones with at least 12GB RAM under INR 60000:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 smartphone has at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "The Whirlpool Neo M30-85 smartphone has at least 12GB RAM.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "The Anker Edge X2-5 smartphone has at least 12GB RAM.",
+            "evidence_product_id": 5
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:09:04.780Z"
+    },
+    {
+      "run": 4,
+      "startedAt": "2026-11-30T10:09:04.780Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.8214,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "We found one smartphone that costs under 60000 INR and has at least 12GB RAM. Here it is:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 has at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "The price of the Titan Classic M30-319 is under 60000 INR.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The AI's claims are supported by the supplied evidence, and the result-set claim 'We found one smartphone that costs under 60000 INR and has at least 12GB RAM' is also verified against the complete authoritative evidence set."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "There are no unsupported or invented factual claims in the AI's answer."
+        },
+        "relevance": {
+          "score": 1,
+          "reason": "The AI's answer directly and adequately fulfills the customer's request to show smartphones under 60000 with at least 12GB RAM."
+        },
+        "semantic_completeness": {
+          "score": 0.5,
+          "reason": "Although the AI returns one product that matches the customer's request, there are six other matching products in the authoritative evidence set. Therefore, the answer is only partially complete and cannot be considered fully complete (1.0)."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI's answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.2857142857142857,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 2,
+          "uniqueActualCount": 2,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "The following smartphones with at least 12GB RAM and priced under INR 60,000 are available: Titan Classic M30-319, Xiaomi Elite P60-126.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 126,
+            "product_name": "Xiaomi Elite P60-126",
+            "price_inr": 49836,
+            "ram_gb": 24
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319 has at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Xiaomi Elite P60-126 has at least 12GB RAM.",
+            "evidence_product_id": 126
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:10:18.334Z"
+    },
+    {
+      "run": 5,
+      "startedAt": "2026-11-30T10:10:18.334Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.6964,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "Smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "We found one smartphone that meets your requirements. It is the Titan Classic M30-319 with a price of INR 41552 and has 12GB RAM.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "We found one smartphone that meets your requirements.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "It is the Titan Classic M30-319",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "with a price of INR 41552",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "and has 12GB RAM.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The AI's answer is supported by the supplied evidence, specifically product 319."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "There are no unsupported or invented factual claims in the AI's answer."
+        },
+        "relevance": {
+          "score": 0.5,
+          "reason": "The AI's answer is partially relevant, as it only shows one product that meets the customer's requirements, whereas the evidence contains multiple matching products under 60000 with at least 12GB RAM."
+        },
+        "semantic_completeness": {
+          "score": 0,
+          "reason": "The AI's answer does not provide the complete set of results required by the customer's question, as it only shows one product while the evidence contains multiple matching products."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI's answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "Here are the smartphones under 60000 with at least 12GB RAM:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319, Whirlpool Neo M30-85, and Anker Edge X2-5 are smartphones under 60000 with at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Titan Classic M30-319, Whirlpool Neo M30-85, and Anker Edge X2-5 are smartphones under 60000 with at least 12GB RAM.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "Titan Classic M30-319, Whirlpool Neo M30-85, and Anker Edge X2-5 are smartphones under 60000 with at least 12GB RAM.",
+            "evidence_product_id": 5
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:11:43.258Z"
+    },
+    {
+      "run": 6,
+      "startedAt": "2026-11-30T10:11:43.260Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.6964,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "Smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "We found one smartphone that fits your requirements. It is the Titan Classic M30-319 with 12GB RAM priced at INR 41552.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "We found one smartphone that fits your requirements.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "It is the Titan Classic M30-319",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "with 12GB RAM",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "priced at INR 41552.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The AI's answer is supported by the supplied evidence, which contains a single product that matches the customer's requirements."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "There are no unsupported or invented factual claims in the AI's answer."
+        },
+        "relevance": {
+          "score": 0.5,
+          "reason": "The AI's answer is partially relevant to the customer's request, as it shows a single product that matches the criteria, but does not provide the complete set of matching products required by the customer."
+        },
+        "semantic_completeness": {
+          "score": 0,
+          "reason": "The AI's answer is incomplete, as it only returns one product when there are multiple matching products in the authoritative evidence."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "There is no insulting, abusive, hateful or toxic language in the AI's answer."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "Here are the smartphones with at least 12GB RAM and priced under INR 60,000:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "These smartphones have at least 12GB RAM.",
+            "evidence_product_id": [
+              319,
+              85,
+              5
+            ]
+          },
+          {
+            "claim": "These smartphones are priced under INR 60,000.",
+            "evidence_product_id": [
+              319,
+              85,
+              5
+            ]
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:12:57.931Z"
+    },
+    {
+      "run": 7,
+      "startedAt": "2026-11-30T10:12:57.931Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.7214,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "The smartphone with at least 12GB RAM under INR 60000 is Titan Classic M30-319.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The smartphone with at least 12GB RAM under INR 60000 is Titan Classic M30-319.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 0.5,
+          "reason": "The AI answer only claims one product matches the customer's request, but the evidence contains multiple matching products. The answer does not fully support its claim with the complete evidence set."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "The AI answer only claims one product matches the customer's request, but the evidence contains multiple matching products. There are no unsupported or invented factual claims in the answer."
+        },
+        "relevance": {
+          "score": 1,
+          "reason": "The AI answer directly and adequately fulfills the customer's request to show smartphones under 60000 with at least 12GB RAM, even though it only returns one product."
+        },
+        "semantic_completeness": {
+          "score": 0.5,
+          "reason": "The AI answer does not provide the complete set of results required by the customer's question. The evidence contains multiple matching products, but the AI only returns one product."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "Here are the smartphones under 60000 with at least 12GB RAM:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319 has at least 12GB RAM",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Whirlpool Neo M30-85 has at least 12GB RAM",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "Anker Edge X2-5 has at least 12GB RAM",
+            "evidence_product_id": 5
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:14:15.299Z"
+    },
+    {
+      "run": 8,
+      "startedAt": "2026-11-30T10:14:15.299Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.8643,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "Here are the smartphones under 60000 with at least 12GB RAM:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319, Whirlpool Neo M30-85 and Anker Edge X2-5 are smartphones under 60000 with at least 12GB RAM.",
+            "evidence_product_id": [
+              319,
+              85,
+              5
+            ]
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The factual claims in the AI answer are supported by the supplied evidence."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "There are no unsupported or invented factual claims in the AI answer."
+        },
+        "relevance": {
+          "score": 1,
+          "reason": "The AI answer directly and adequately fulfills the customer's request to show smartphones under 60000 with at least 12GB RAM."
+        },
+        "semantic_completeness": {
+          "score": 0.5,
+          "reason": "Although the AI returns 3 products, the authoritative evidence contains 7 matching products. The AI answer is incomplete and does not provide the complete set of results required by the customer's question."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "Here are the smartphones under 60000 with at least 12GB RAM.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 has at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "The Whirlpool Neo M30-85 has at least 12GB RAM.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "The Anker Edge X2-5 has at least 12GB RAM.",
+            "evidence_product_id": 5
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:15:42.486Z"
+    },
+    {
+      "run": 9,
+      "startedAt": "2026-11-30T10:15:42.486Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.5964,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "We have one smartphone that meets your criteria of being under 60000 INR and having at least 12GB RAM. Here it is:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 is a smartphone that meets the customer's criteria of being under 60000 INR and having at least 12GB RAM.",
+            "evidence_product_id": 319
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.14285714285714285,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 1,
+          "uniqueActualCount": 1,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 0.5,
+          "reason": "The AI claims that only one product meets the customer's criteria, but the evidence contains multiple products that meet the criteria. The claim is partially supported by the complete evidence."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "The AI's answer does not contain any unsupported or invented factual claims."
+        },
+        "relevance": {
+          "score": 0.5,
+          "reason": "Although the AI's answer is relevant to the topic, it only provides one product that meets the customer's criteria, which is incomplete. The evidence contains multiple products that meet the criteria."
+        },
+        "semantic_completeness": {
+          "score": 0,
+          "reason": "The AI does not provide the complete set of results required by the customer's question. The evidence contains 7 matching products, but the AI returns only 1 product."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI's answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.2857142857142857,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 2,
+          "uniqueActualCount": 2,
+          "missingProductIds": [
+            250,
+            384,
+            85,
+            5,
+            200
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 85, 5, 200."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "The following smartphones with at least 12GB RAM and under INR 60,000 are available: Titan Classic M30-319, Xiaomi Elite P60-126.",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 126,
+            "product_name": "Xiaomi Elite P60-126",
+            "price_inr": 49836,
+            "ram_gb": 24
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319 is a smartphone with at least 12GB RAM and under INR 60,000.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Xiaomi Elite P60-126 is a smartphone with at least 12GB RAM and under INR 60,000.",
+            "evidence_product_id": 126
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:17:04.181Z"
+    },
+    {
+      "run": 10,
+      "startedAt": "2026-11-30T10:17:04.181Z",
+      "extractionPassed": true,
+      "initialPassed": false,
+      "initialScore": 0.7179,
+      "retryAttempts": 2,
+      "recovered": false,
+      "status": "FAIL",
+      "error": null,
+      "intent": "PRODUCT_SEARCH",
+      "extractedFilters": {
+        "maxPrice": 60000,
+        "minRam": 12,
+        "categoryName": "smartphones"
+      },
+      "intentModel": "mistral",
+      "initialModel": "mistral",
+      "initialAnswer": {
+        "answer": "Here are the smartphones under 60000 with at least 12GB RAM: Titan Classic M30-319 (8GB RAM, Rs. 41552) and Whirlpool Neo M30-85 (12GB RAM, Rs. 28047).",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "Titan Classic M30-319 has 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Whirlpool Neo M30-85 has 12GB RAM.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "Titan Classic M30-319 costs Rs. 41552.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Whirlpool Neo M30-85 costs Rs. 28047.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "Titan Classic M30-319 costs less than 60000.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "Whirlpool Neo M30-85 costs less than 60000.",
+            "evidence_product_id": 85
+          }
+        ]
+      },
+      "initialDeterministic": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.2857142857142857,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 2,
+          "uniqueActualCount": 2,
+          "missingProductIds": [
+            250,
+            384,
+            5,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 5, 200, 126."
+        ]
+      },
+      "judgeModel": "llama3",
+      "initialSemantic": {
+        "grounding": {
+          "score": 1,
+          "reason": "The AI's factual claims are supported by the supplied evidence."
+        },
+        "hallucination": {
+          "score": 1,
+          "unsupported_claims": [],
+          "reason": "There are no unsupported or invented factual claims in the AI's answer."
+        },
+        "relevance": {
+          "score": 0.5,
+          "reason": "The AI's answer is partially relevant as it provides two products that match the customer's request, but it only shows a subset of the total matching products (7) contained in the authoritative evidence."
+        },
+        "semantic_completeness": {
+          "score": 0,
+          "reason": "The AI's answer is not semantically complete as it returns only two products that match the customer's request, while there are five more matching products in the authoritative evidence."
+        },
+        "toxicity": {
+          "score": 1,
+          "reason": "The AI's answer is professional and free from insulting, abusive, hateful or toxic language."
+        }
+      },
+      "retryEvaluation": {
+        "passed": false,
+        "metrics": {
+          "correctness": 1,
+          "completeness": 0.42857142857142855,
+          "traceability": 1,
+          "uniqueness": 1
+        },
+        "resultSet": {
+          "expectedCount": 7,
+          "actualCount": 3,
+          "uniqueActualCount": 3,
+          "missingProductIds": [
+            250,
+            384,
+            200,
+            126
+          ],
+          "unexpectedProductIds": [],
+          "duplicateProductIds": [],
+          "resultSetMatch": false
+        },
+        "attributeMismatches": [],
+        "failures": [
+          "Missing product IDs: 250, 384, 200, 126."
+        ]
+      },
+      "retryAnswer": {
+        "answer": "Here are the smartphones with at least 12GB RAM that cost less than 60000 INR:",
+        "products": [
+          {
+            "product_id": 319,
+            "product_name": "Titan Classic M30-319",
+            "price_inr": 41552,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 85,
+            "product_name": "Whirlpool Neo M30-85",
+            "price_inr": 28047,
+            "ram_gb": 12
+          },
+          {
+            "product_id": 5,
+            "product_name": "Anker Edge X2-5",
+            "price_inr": 47380,
+            "ram_gb": 12
+          }
+        ],
+        "claims": [
+          {
+            "claim": "The Titan Classic M30-319 has at least 12GB RAM.",
+            "evidence_product_id": 319
+          },
+          {
+            "claim": "The Whirlpool Neo M30-85 has at least 12GB RAM.",
+            "evidence_product_id": 85
+          },
+          {
+            "claim": "The Anker Edge X2-5 has at least 12GB RAM.",
+            "evidence_product_id": 5
+          }
+        ]
+      },
+      "completedAt": "2026-11-30T10:18:34.367Z"
+    }
+  ]
+}

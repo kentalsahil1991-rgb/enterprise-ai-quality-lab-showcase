@@ -1,0 +1,74 @@
+[
+  {
+    "test_id": "GD-001",
+    "question": "Show me smartphones under 60000 with at least 12GB RAM",
+    "intent": "PRODUCT_SEARCH",
+    "filters": {
+      "maxPrice": 60000,
+      "minRam": 12,
+      "categoryName": "Smartphones"
+    },
+    "required_properties": [
+      "price_inr",
+      "ram_gb",
+      "category_name"
+    ]
+  },
+  {
+    "test_id": "GD-002",
+    "question": "Find smartphones under 50000 with at least 16GB RAM",
+    "intent": "PRODUCT_SEARCH",
+    "filters": {
+      "maxPrice": 50000,
+      "minRam": 16,
+      "categoryName": "Smartphones"
+    },
+    "required_properties": [
+      "price_inr",
+      "ram_gb",
+      "category_name"
+    ]
+  },
+  {
+    "test_id": "GD-003",
+    "question": "Find smartphones under 60000 with at least 24GB RAM",
+    "intent": "PRODUCT_SEARCH",
+    "filters": {
+      "maxPrice": 60000,
+      "minRam": 24,
+      "categoryName": "Smartphones"
+    },
+    "required_properties": [
+      "price_inr",
+      "ram_gb",
+      "category_name"
+    ]
+  },
+  {
+    "test_id": "GD-004",
+    "question": "Find smartphones under 1000 with at least 12GB RAM",
+    "intent": "PRODUCT_SEARCH",
+    "filters": {
+      "maxPrice": 1000,
+      "minRam": 12,
+      "categoryName": "Smartphones"
+    },
+    "expected_result_count": 0
+  },
+  {
+    "test_id": "GD-005",
+    "question": "Find smartphones under 60000 with at least 12GB RAM",
+    "intent": "PRODUCT_SEARCH",
+    "filters": {
+      "maxPrice": 60000,
+      "minRam": 12,
+      "categoryName": "Smartphones"
+    },
+    "required_properties": [
+      "product_name",
+      "price_inr",
+      "ram_gb",
+      "category_name"
+    ]
+  }
+]
